@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">  
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="estilos.css">
+        <script src="scripts.js"></script>
+
+        <title>Estacionamento</title>
+    </head>
+
+    <body>
+        <header>
+            <h1>Estacionamento</h1>
+            <p>Insira um valor para estacionar, até R$5,00</p>
+        </header>
+
+        <main>
+            <section>
+                <ul>
+                    <li>R$1,00 - 30 minutos</li>
+                    <li>R$1,75 - 60 minutos</li>
+                    <li>R$3,00 - 120 minutos (tempo máximo permitido)</li>
+                </ul>
+                <br>
+            </section>
+
+            <section>
+                <form type="submit" id="form">
+                    <label for="valor">Valor</label>
+                    <input type="decimal" id="valor" name="valor" required />
+
+                    <button onclick="calcularValor()" type="submit">
+                        Calcular
+                    </button>
+                </form>
+
+                <p id="resultado"></p>
+                <p id="tentativas"></p>
+            </section>
+            
+            <section>
+
+            </section>
+
+            <section>
+
+            </section>
+        </main>
+        
+        <footer>
+            <p>
+                &copy; 2025 Ricardo Takara - Todos os direitos reservados
+            </p>
+
+            <hr>
+
+            <p>
+                Conecte-se Comigo:
+            </p>
+            <a href="https://www.linkedin.com/in/ricardotakara/">Linkedin</a>
+
+            <br>
+
+            <a href="https://www.facebook.com/ricardo.takara.1830/">Facebook</a>
+        </footer>
+    </body>
+</html>
